@@ -1,0 +1,162 @@
+{
+    "events": [
+        {
+            "category": "economic_activity",
+            "country_id": 37,
+            "currency": "CNY",
+            "description": "China Manufacturing Purchasing Managers Index (PMI) provides an early indication each month of economic activities in the Chinese manufacturing sector.It is compiled by China Federation of Logistics &amp; Purchasing (CFLP) and China Logistics Information Centre (CLIC), based on data collected by the National Bureau of Statistics (NBS).Li &amp; Fung Research Centre is responsible for drafting and disseminating the English PMI report. Every month questionnaires are sent to over 700 manufacturing enterprises all over China. The data presented here is compiled from the enterprises  responses about their purchasing activities and supply situations.  The PMI should be compared to other economic data sources when used in decision-making. &lt;/BR&gt;A higher than expected reading should be taken as positive/bullish for the CNY , while a lower than expected reading should be taken as negative/bearish for the CNY.",
+            "event_id": 594,
+            "event_meta_title": "China Manufacturing Purchasing Managers Index (PMI)",
+            "event_translated": "Manufacturing PMI",
+            "importance": "high",
+            "long_name": "China Manufacturing Purchasing Managers Index (PMI)",
+            "page_link": "/economic-calendar/chinese-manufacturing-pmi-594",
+            "short_name": "Manufacturing PMI",
+            "source": "China Federation of Logistics & Purchasing (CFLP)",
+            "source_url": "http://www.chinawuliu.com.cn/"
+        },
+        {
+            "category": "economic_activity",
+            "country_id": 37,
+            "currency": "CNY",
+            "description": "China Non-Manufacturing Purchasing Managers Index (PMI) provides an early indication each month of economic activities in the Chinese Non-manufacturing sector.It is compiled by China Federation of Logistics &amp; Purchasing (CFLP) and China Logistics Information Centre (CLIC), based on data collected by the National Bureau of Statistics (NBS).Li &amp; Fung Research Centre is responsible for drafting and disseminating the English PMI report. Every month questionnaires are sent to over 700 Non-manufacturing enterprises all over China. The data presented here is compiled from the enterprises responses about their purchasing activities and supply situations. The PMI should be compared to other economic data sources when used in decision-making. \r\nA higher than expected reading should be taken as positive/bullish for the CNY , while a lower than expected reading should be taken as negative/bearish for the CNY.",
+            "event_id": 831,
+            "event_meta_title": "China Non-Manufacturing Purchasing Managers Index (PMI)",
+            "event_translated": "Non-Manufacturing PMI",
+            "importance": "medium",
+            "long_name": "China Non-Manufacturing Purchasing Managers Index (PMI)",
+            "page_link": "/economic-calendar/chinese-non-manufacturing-pmi-831",
+            "short_name": "Non-Manufacturing PMI",
+            "source": "China Federation of Logistics and Purchasing (CFLP)",
+            "source_url": "http://en.chinawuliu.com.cn/cflp-news/"
+        },
+        {
+            "category": "central_banks",
+            "country_id": 5,
+            "currency": "USD",
+            "description": "Federal Reserve Chair Jerome Powell (Feb. 2018 – Feb. 2026) is to speak. As head of the Fed, which controls short term interest rates, he has more influence over the U.S. dollar's value than any other person. Traders closely watch his speeches as they are often used to drop hints regarding future monetary policy.",
+            "event_id": 1738,
+            "event_meta_title": "United States Federal Reserve Chair Powell Speaks",
+            "event_translated": "Fed Chair Powell Speaks",
+            "event_type": "speech",
+            "importance": "high",
+            "long_name": "U.S. Fed Chair Powell Speaks",
+            "page_link": "/economic-calendar/fed-chair-powell-speaks-1738",
+            "short_name": "Fed Chair Powell Speaks",
+            "source": "Federal Reserve",
+            "source_url": "https://www.federalreserve.gov/newsevents/speeches.htm"
+        },
+        {
+            "category": "economic_activity",
+            "country_id": 37,
+            "currency": "CNY",
+            "description": "The Composite PMI Index measures the activity level of purchasing managers in the both sectors. A reading above 50 indicates expansion in the sector; a reading below 50 indicates contraction. A higher than expected reading should be taken as positive/bullish for the CNY , while a lower than expected reading should be taken as negative/bearish for the CNY.",
+            "event_id": 1913,
+            "event_meta_title": "China Composite Purchasing Managers' Index",
+            "event_translated": "Chinese Composite PMI",
+            "importance": "medium",
+            "long_name": "China Composite Purchasing Managers' Index (PMI)",
+            "page_link": "/economic-calendar/chinese-composite-pmi-1913",
+            "short_name": "Chinese Composite PMI",
+            "source": "National Bureau of Statistics of China",
+            "source_url": "https://www.stats.gov.cn/"
+        },
+        {
+            "category": "central_banks",
+            "country_id": 72,
+            "currency": "EUR",
+            "description": "Isabel Schnabel, member of the Executive Board of the European Central Bank, is set to speak. Her speeches often contain indications on the future possible direction of monetary policy.",
+            "event_id": 1982,
+            "event_meta_title": "European Central Bank (ECB) Schnabel Speaks",
+            "event_translated": "ECB's Schnabel Speaks",
+            "event_type": "speech",
+            "importance": "medium",
+            "long_name": "European Central Bank Schnabel Speaks",
+            "page_link": "/economic-calendar/ecb's-schnabel-speaks-1982",
+            "short_name": "ECB's Schnabel Speaks",
+            "source": "European Central Bank",
+            "source_url": "https://www.ecb.europa.eu/press/pubbydate/html/index.en.html?name_of_publication=Speech"
+        },
+        {
+            "category": "central_banks",
+            "country_id": 5,
+            "currency": "USD",
+            "description": "",
+            "event_id": 1997,
+            "event_meta_title": "United States Federal Reserve Waller Speaks",
+            "event_translated": "Fed Waller Speaks",
+            "event_type": "speech",
+            "importance": "medium",
+            "long_name": "U.S. Fed Waller Speaks",
+            "page_link": "/economic-calendar/fed-waller-speaks-1997",
+            "short_name": "Fed Waller Speaks",
+            "source": "Federal Reserve",
+            "source_url": "https://www.federalreserve.gov/newsevents/speeches.htm"
+        }
+    ],
+    "next_page_cursor": null,
+    "occurrences": [
+        {
+            "actual_to_forecast": "neutral",
+            "event_id": 1982,
+            "occurrence_id": 550660,
+            "occurrence_time": "2026-05-31T00:10:00Z",
+            "precision": 1,
+            "preliminary": false,
+            "revised_to_previous": "neutral"
+        },
+        {
+            "actual_to_forecast": "neutral",
+            "event_id": 1738,
+            "occurrence_id": 550664,
+            "occurrence_time": "2026-05-31T00:30:00Z",
+            "precision": 2,
+            "preliminary": false,
+            "revised_to_previous": "neutral"
+        },
+        {
+            "actual_to_forecast": "neutral",
+            "event_id": 831,
+            "forecast": 49.5,
+            "occurrence_id": 548084,
+            "occurrence_time": "2026-05-31T01:30:00Z",
+            "precision": 1,
+            "preliminary": false,
+            "previous": 49.4,
+            "reference_period": "May",
+            "revised_to_previous": "neutral"
+        },
+        {
+            "actual_to_forecast": "neutral",
+            "event_id": 1913,
+            "occurrence_id": 548085,
+            "occurrence_time": "2026-05-31T01:30:00Z",
+            "precision": 1,
+            "preliminary": false,
+            "previous": 50.1,
+            "reference_period": "May",
+            "revised_to_previous": "neutral"
+        },
+        {
+            "actual_to_forecast": "neutral",
+            "event_id": 594,
+            "forecast": 50.2,
+            "occurrence_id": 548086,
+            "occurrence_time": "2026-05-31T01:30:00Z",
+            "precision": 1,
+            "preliminary": false,
+            "previous": 50.3,
+            "reference_period": "May",
+            "revised_to_previous": "neutral"
+        },
+        {
+            "actual_to_forecast": "neutral",
+            "event_id": 1997,
+            "occurrence_id": 550128,
+            "occurrence_time": "2026-05-31T12:30:00Z",
+            "precision": 1,
+            "preliminary": false,
+            "revised_to_previous": "neutral"
+        }
+    ]
+}
